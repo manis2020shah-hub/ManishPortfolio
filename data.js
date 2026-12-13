@@ -16,8 +16,8 @@ var ME = {
   initials: "MS",
   field:    "Green Hydrogen & Nanomaterials",   // shown in the browser tab
   coords:   "27.6674° N · 85.3086° E — Lalitpur, Nepal",
-  pitch:    "I build the cell, isolate one variable, and report what the instrument actually showed — *water electrolysis*, *green-synthesised nanomaterials*, and the sensors that measure them.",
-  role:     "Physics graduate · Research Assistant at Innovation Ghar Nepal. green hydrogen electrolysis and green-synthesised nanomaterials",
+  pitch:    "Ongoing research project is Alkaline Fuel cell and worked on green hydrogen production by electrolysis, green-synthesized copper nanoparticles and the antibiotic susceptibility pattern.",
+  role:     "BSc Physics graduate, Research Assistant at Department of Physics, Physics Laboratory, Patan Multiple Campus, Patan Dhoka, Lalitpur, since February 2023",
   status:   "Seeking a funded MSc / PhD research assistantship · Spring / Fall 2027",
   location: "Lalitpur, Nepal",
   photo:    "photo.png",  // sits next to index.html; swap for a URL if you host it
@@ -142,14 +142,12 @@ var THESIS = {
 var MINIS = [
   { title: "Synthesis of graphene and fabrication of a graphene gas sensor",
     detail: "Design and modelling of the sensor fabrication, sensitivity analysis across graphene parameters, and the Arduino programming behind the readout." },
-  { title: "Thermal evaluation of an evacuated solar-tube receiver",
-    detail: "Hands-on work through the manufacturing process, with thermal performance evaluation of the receiver." },
   { title: "Poster presentation, 6th National Science Day",
     detail: "Nepal Academy of Science and Technology (NAST), Khumaltar, Lalitpur — demonstration of project work." }
 ];
 
 var JOBS = [
-  { years: "Feb 2023 — present", role: "Research Assistant", org: "Innovation Ghar Nepal, Lalitpur",
+  { years: "Feb 2023 — present", role: "Research Assistant", org: "Department of Physics, Physics Laboratory, Patan Multiple Campus, Patan Dhoka, Lalitpur",
     detail: "Data handling and analysis; preparing research proposals; preparing articles for publication." },
   { years: "Nov 2021 — Feb 2022", role: "Data Entry", org: "Central Bureau of Statistics, Nepal",
     detail: "Transferring survey data from paper to database, maintaining data accuracy, and following collection protocols." },
@@ -167,8 +165,7 @@ var SKILLS = [
     { name: "C and QBASIC", note: "Programming fundamentals." },
     { name: "Python", note: "Workshop on Python for supercomputing." },
     { name: "R", note: "Statistical analysis." },
-    { name: "Origin Pro", note: "Data analysis and plotting." },
-    { name: "Deep learning in physics", note: "15-day training — applied, not yet published." }
+    { name: "Origin Pro", note: "Data analysis and plotting." }
   ]},
   { group: "Research communication", items: [
     { name: "Conference paper preparation", note: "" },
