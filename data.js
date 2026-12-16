@@ -32,14 +32,13 @@ var ME = {
 
 /* The Profile section. One string per paragraph; *stars* italicise, **doubles** bold. */
 var PROFILE = [
-  "I am a physics graduate working at the experimental end of energy materials, and a research assistant at **Innovation Ghar Nepal** since February 2023. My work runs from **green hydrogen production by water electrolysis**, through **green synthesis of copper nanoparticles from waste materials**, to **graphene synthesis and gas-sensor fabrication**.",
-  "The common thread is the measurement itself: building the cell or the sensor, isolating one variable, and reporting what the instrument actually showed. A physics training is what makes that transferable — the electrochemistry, the nanomaterials and the sensing are different subjects, but they are the same discipline of controlled measurement."
+  "I am a BSc Physics graduate from Patan Multiple Campus, TU, working at the experimental end of energy and materials science, and a research assistant at the **Department of Physics, Physics Laboratory, Patan Multiple Campus**, Patan Dhoka, Lalitpur, since February 2023. My work runs from **green hydrogen production by water electrolysis**, through **green synthesis of copper nanoparticles from waste materials**, to **graphene synthesis and gas-sensor fabrication**. My current work is on the **Alkaline Fuel Cell**."
 ];
 
 /* The short fact column beside the profile. */
 var FACTS = [
   { k: "Degree",   v: "B.Sc. Physics, Mathematics, Statistics" },
-  { k: "Standing", v: "60.15% · Tribhuvan University" },
+  { k: "Standing", v: "54.85% · Tribhuvan University" },
   { k: "Focus",    v: "Water electrolysis · green nanomaterials · gas sensors" },
   { k: "Based in", v: "Lalitpur, Nepal" }
 ];
@@ -64,7 +63,7 @@ var WORKS = [
       { v: "NaCl, 0–5 g", l: "Electrolyte" },
       { v: "Graphite, Ø15 × 75 mm", l: "Electrode material" }
     ],
-    links: [ { label: "Paper", url: "" }, { label: "PDF", url: "" } ],
+    links: [ { label: "PDF", url: "hydrogen%20final%20(1).pdf" } ],
     // why: "The strongest card for a physics applicant. Electrolyzer, electrocatalysis and fuel-cell groups use this exact vocabulary daily, and they sit in Chemical, Mechanical and Materials Engineering as well as Physics."
   },
   {
@@ -87,7 +86,7 @@ var WORKS = [
       { v: "pH 9 · 60 °C · 2 h", l: "Synthesis conditions" },
       { v: "221 nm", l: "UV–vis peak" }
     ],
-    links: [ { label: "Paper", url: "" }, { label: "PDF", url: "" } ],
+    links: [ { label: "PDF", url: "GREEN%20SYNTHESIS%20OF%20COPPER%20NANOPARTICLES%20FROM%20AGRO%20-%20with%20references.pdf" } ],
     // why: "Green synthesis from waste feedstock is an active research area in its own right, and pairing it with photocatalytic removal of pharmaceutical pollutants puts the work in front of environmental-nanomaterials and water-treatment groups as well. Several of the groups doing metal-oxide nanocrystal work sit in Physics departments — the lowest-friction transfer from a B.Sc. Physics."
   },
   {
@@ -110,7 +109,7 @@ var WORKS = [
       { v: "90.14%", l: "Gram-negative" },
       { v: "42.25%", l: "Multidrug-resistant" }
     ],
-    links: [ { label: "Paper", url: "" }, { label: "PDF", url: "" } ],
+    links: [ { label: "PDF", url: "Antibiotic%20susceptibility%20pattern%20of%20bacterial%20pathogens%20isolated%20from%20sputum%20of%20patients%20with%20lower%20respiratory%20tract%20infections%20at%20a%20tertiary%20care%20hospital%20in%20Nepal%20-%20Revised.pdf" } ],
     // why: "Where this counts is the instrumentation side — groups building rapid susceptibility measurement with Raman imaging, microfluidics or SERS sensors, where a physics background is an advantage rather than a gap."
   }
 ];
@@ -149,23 +148,17 @@ var MINIS = [
 var JOBS = [
   { years: "Feb 2023 — present", role: "Research Assistant", org: "Department of Physics, Physics Laboratory, Patan Multiple Campus, Patan Dhoka, Lalitpur",
     detail: "Data handling and analysis; preparing research proposals; preparing articles for publication." },
-  { years: "Nov 2021 — Feb 2022", role: "Data Entry", org: "Central Bureau of Statistics, Nepal",
-    detail: "Transferring survey data from paper to database, maintaining data accuracy, and following collection protocols." },
-  { years: "Mar 2019 — Jun 2021", role: "Teacher", org: "Peace Garden English Boarding School, Khokana",
+  { years: "Mar 2022 — present", role: "Part Time Teacher", org: "Eris Academy, Lalitpur, Nepal",
     detail: "Preparing and delivering lessons across a mixed-ability class, varying teaching method to suit the group, and setting assignments." }
 ];
 
 var SKILLS = [
-  { group: "Experimental & fabrication", items: [
-    { name: "Three-electrode electrolysis cell", note: "Built and operated for the green-hydrogen study." },
-    { name: "Green nanoparticle synthesis", note: "Copper recovered from waste materials and prepared as nanoparticles." },
-    { name: "Graphene synthesis and gas-sensor fabrication", note: "Including sensitivity analysis across sensor parameters." }
-  ]},
   { group: "Computing", items: [
     { name: "C and QBASIC", note: "Programming fundamentals." },
     { name: "Python", note: "Workshop on Python for supercomputing." },
     { name: "R", note: "Statistical analysis." },
-    { name: "Origin Pro", note: "Data analysis and plotting." }
+    { name: "Origin Pro", note: "Data analysis and plotting." },
+    { name: "Mendeley Desktop", note: "Reference management and citation." }
   ]},
   { group: "Research communication", items: [
     { name: "Conference paper preparation", note: "" },
@@ -177,22 +170,21 @@ var SKILLS = [
     { name: "Adobe Photoshop", note: "Figure and image preparation." }
   ]},
   { group: "Languages", items: [
-    { name: "Nepali, Maithili, Hindi, English", note: "All fluent, written and spoken." },
-    { hint: "English test score, if you have one — e.g. IELTS 7.0" }
+    { name: "Nepali, Maithili, Hindi, English", note: "All fluent, written and spoken." }
   ]}
 ];
 
 var TRAINING = [
   { name: "Research Methodology and Research Paper Writing / Publication", org: "Centre of Energy Studies (CES) with the University Grants Commission (UGC)", dur: "2 days" },
-  { name: "Deep Learning in Physics", org: "", dur: "15 days" },
-  { name: "Python using Supercomputer", org: "Workshop", dur: "5 days" },
+  { name: "Deep Learning in Physics", org: "", dur: "2 days" },
+  { name: "Python using Supercomputer", org: "Workshop", dur: "2 days" },
   { name: "Diploma in Computer and Basic Training", org: "", dur: "6 months" }
 ];
 
 var EDU = [
   { years: "", degree: "B.Sc. — Physics, Mathematics, Statistics",
     institution: "Patan Multiple Campus, Patan Dhoka, Lalitpur · Tribhuvan University",
-    detail: "60.15% aggregate.",
+    detail: "54.85% aggregate.",
     courses: ["Physics", "Mathematics", "Statistics"] },
   { years: "", degree: "+2 Science",
     institution: "Shikshadeep Higher Secondary School, Biratnagar, Morang · NEB",

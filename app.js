@@ -119,7 +119,7 @@ $("works").innerHTML = WORKS.map(function(w){
       + '<span class="tag tag-role">' + f(w.status, "status") + "</span>"
     + "</div>"
     + "<h3>" + f(w.title, "the paper's title") + "</h3>"
-    + '<p class="venue">' + esc(w.domain) + " · " + f(w.venue, "journal or conference") + "</p>"
+    + '<p class="venue">' + esc(w.domain) + (has(w.venue) ? " · " + esc(w.venue) : "") + "</p>"
     + '<p class="summary">' + rich(w.summary) + "</p>"
     + bench
     + "<div>" + links + "</div>"
