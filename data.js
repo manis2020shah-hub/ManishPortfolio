@@ -38,7 +38,7 @@ var PROFILE = [
 /* The short fact column beside the profile. */
 var FACTS = [
   { k: "Degree",   v: "B.Sc. Physics, Mathematics, Statistics" },
-  { k: "Standing", v: "54.85% · Tribhuvan University" },
+  { k: "Standing", v: "63.25% · Tribhuvan University" },
   { k: "Focus",    v: "Water electrolysis · green nanomaterials · gas sensors" },
   { k: "Based in", v: "Lalitpur, Nepal" }
 ];
@@ -184,7 +184,7 @@ var TRAINING = [
 var EDU = [
   { years: "", degree: "B.Sc. — Physics, Mathematics, Statistics",
     institution: "Patan Multiple Campus, Patan Dhoka, Lalitpur · Tribhuvan University",
-    detail: "54.85% aggregate.",
+    detail: "63.25% aggregate.",
     courses: ["Physics", "Mathematics", "Statistics"] },
   { years: "", degree: "+2 Science",
     institution: "Shikshadeep Higher Secondary School, Biratnagar, Morang · NEB",
